@@ -79,6 +79,3 @@ Em Relatórios: agrupamentos por dia da semana, estratégia, setup, contratos e 
 - Sem multiusuário, nuvem, sincronização ou integração com corretoras.
 - Código de receita, alíquota, vigência e vencimentos são informados por você.
 
-## Licença
-
-Defina a licença do repositório (por exemplo, MIT) antes de publicar.
